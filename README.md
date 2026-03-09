@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá, eu sou Marco 👋
 
-<!--
-**marcopoiani/marcopoiani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas  
+💻 Focado em Python, Data Analysis e Desenvolvimento Web  
 
-Here are some ideas to get you started:
+## Tecnologias
+- Python
+- HTML / CSS / JavaScript
+- SQL (básico)
+- Jupyter Notebook
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+
+📊 Análise de Dados Empresariais  
+Projeto de análise de dados para identificar oportunidades de crescimento em uma empresa.
+
+🤖 Chatbot para Atendimento ao Cliente  
+Site com chatbot de FAQ e redirecionamento para atendimento via WhatsApp.
+
+## Contato
+LinkedIn: https://www.linkedin.com/in/marcopoiani/  
+Email: marcopoiani2005@gmail.com
